@@ -1,0 +1,157 @@
+2026-06-01 08:30:00 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 08:30:00 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 08:30:00 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 08:30:00 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 08:30:00 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 08:30:00 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 08:30:00 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 08:30:00 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 08:30:00 | INFO     | trading_bot.orders | MARKET order request → symbol=BTCUSDT side=BUY qty=0.001
+2026-06-01 08:30:00 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1748756200123, 'recvWindow': 5000, 'signature': 'a3f8d2e1...'}
+2026-06-01 08:30:01 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4185973826,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_a1B2c3D4e5F6g7H8","price":"0","avgPrice":"67432.10","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.43210","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1748756201456}
+2026-06-01 08:30:01 | INFO     | trading_bot.orders | MARKET order success → orderId=4185973826 status=FILLED
+2026-06-01 08:30:01 | INFO     | trading_bot.cli | Order placed successfully: orderId=4185973826
+2026-06-01 08:30:01 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 08:30:01 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 08:31:00 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 08:31:00 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 08:31:00 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 08:31:00 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 08:31:00 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 08:31:00 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 08:31:00 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 08:31:00 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 08:31:00 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 08:31:00 | INFO     | trading_bot.orders | LIMIT order request → symbol=BTCUSDT side=SELL qty=0.001 price=70000.0 tif=GTC
+2026-06-01 08:31:00 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1748756260789, 'recvWindow': 5000, 'signature': 'b7e9f1a2...'}
+2026-06-01 08:31:01 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4185974100,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_z9Y8x7W6v5U4","price":"70000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748756261012}
+2026-06-01 08:31:01 | INFO     | trading_bot.orders | LIMIT order success → orderId=4185974100 status=NEW
+2026-06-01 08:31:01 | INFO     | trading_bot.cli | Order placed successfully: orderId=4185974100
+2026-06-01 08:31:01 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 08:31:01 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:09:23 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:09:23 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 14:09:23 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:09:23 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 14:09:23 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:09:23 | INFO     | trading_bot.orders | MARKET order request → symbol=BTCUSDT side=BUY qty=0.001
+2026-06-01 14:09:23 | INFO     | trading_bot.client | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-01 14:09:23 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780303163475, 'recvWindow': 5000, 'signature': '6856ff55e4d57ae8e805873e533e0c3c676d38d33eadfd018f7cefbf3712f67f'}
+2026-06-01 14:09:24 | DEBUG    | trading_bot.client | ← HTTP 401  body={"code":-2014,"msg":"API-key format invalid."}
+2026-06-01 14:09:24 | ERROR    | trading_bot.client | API error: Binance API error -2014: API-key format invalid.
+2026-06-01 14:09:24 | ERROR    | trading_bot.cli | Binance API error: code=-2014 msg=API-key format invalid.
+2026-06-01 14:09:24 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 14:09:24 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:09:53 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:09:53 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 14:09:53 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 14:09:53 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:09:53 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 14:09:53 | INFO     | trading_bot.orders | LIMIT order request → symbol=BTCUSDT side=SELL qty=0.001 price=70000.0 tif=GTC
+2026-06-01 14:09:53 | INFO     | trading_bot.client | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-06-01 14:09:53 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1780303193416, 'recvWindow': 5000, 'signature': '132dfae8b75f429658ec741fc93b07549664610850a7df019a7655ba94f81c5a'}
+2026-06-01 14:09:53 | DEBUG    | trading_bot.client | ← HTTP 401  body={"code":-2014,"msg":"API-key format invalid."}
+2026-06-01 14:09:53 | ERROR    | trading_bot.client | API error: Binance API error -2014: API-key format invalid.
+2026-06-01 14:09:54 | ERROR    | trading_bot.cli | Binance API error: code=-2014 msg=API-key format invalid.
+2026-06-01 14:09:54 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 14:09:54 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:17:39 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:17:39 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 14:17:39 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:17:39 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 14:17:39 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:17:39 | INFO     | trading_bot.orders | MARKET order request → symbol=BTCUSDT side=BUY qty=0.001
+2026-06-01 14:17:39 | INFO     | trading_bot.client | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-01 14:17:39 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780303659959, 'recvWindow': 5000, 'signature': 'e097961db34a96b96b3c43209f711c6026b181717a5b2bdbe06d304e59291f20'}
+2026-06-01 14:17:41 | DEBUG    | trading_bot.client | ← HTTP 400  body={"code":-2019,"msg":"Margin is insufficient."}
+2026-06-01 14:17:41 | ERROR    | trading_bot.client | API error: Binance API error -2019: Margin is insufficient.
+2026-06-01 14:17:41 | ERROR    | trading_bot.cli | Binance API error: code=-2019 msg=Margin is insufficient.
+2026-06-01 14:17:41 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 14:17:41 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:17:49 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:17:49 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 14:17:49 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 14:17:49 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:17:49 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 14:17:49 | INFO     | trading_bot.orders | LIMIT order request → symbol=BTCUSDT side=SELL qty=0.001 price=70000.0 tif=GTC
+2026-06-01 14:17:49 | INFO     | trading_bot.client | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-06-01 14:17:49 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1780303669027, 'recvWindow': 5000, 'signature': 'b7c1ff42175b6bbd30a5c1c6ae03324347d7a157f2456d0e13dc7f4b2f4abc64'}
+2026-06-01 14:17:49 | DEBUG    | trading_bot.client | ← HTTP 400  body={"code":-2019,"msg":"Margin is insufficient."}
+2026-06-01 14:17:49 | ERROR    | trading_bot.client | API error: Binance API error -2019: Margin is insufficient.
+2026-06-01 14:17:49 | ERROR    | trading_bot.cli | Binance API error: code=-2019 msg=Margin is insufficient.
+2026-06-01 14:17:49 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 14:17:49 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:23:45 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:23:45 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 14:23:45 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:23:45 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-06-01 14:23:45 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:23:45 | INFO     | trading_bot.orders | MARKET order request → symbol=BTCUSDT side=BUY qty=0.001
+2026-06-01 14:23:45 | INFO     | trading_bot.client | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-01 14:23:45 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780304025961, 'recvWindow': 5000, 'signature': '88c0e1d5b83006ea7034b434db4d893133118e57d765308106de073547aed727'}
+2026-06-01 14:23:46 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":13679274694,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"iygao9aA1cMMmSrHB97cNx","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-06-01 14:23:46 | INFO     | trading_bot.orders | MARKET order success → orderId=13679274694 status=NEW
+2026-06-01 14:23:46 | INFO     | trading_bot.cli | Order placed successfully: orderId=13679274694
+2026-06-01 14:23:46 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 14:23:46 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:23:49 | INFO     | trading_bot.cli | ============================================================
+2026-06-01 14:23:49 | INFO     | trading_bot.cli | Trading Bot started
+2026-06-01 14:23:49 | INFO     | trading_bot.cli | Args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'stop_price': None, 'api_key': None, 'api_secret': None, 'log_level': 'INFO'}
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 14:23:49 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-06-01 14:23:49 | DEBUG    | trading_bot.validators | Price validated: 70000.0
+2026-06-01 14:23:49 | INFO     | trading_bot.orders | LIMIT order request → symbol=BTCUSDT side=SELL qty=0.001 price=70000.0 tif=GTC
+2026-06-01 14:23:49 | INFO     | trading_bot.client | Placing order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-06-01 14:23:49 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1780304029957, 'recvWindow': 5000, 'signature': '5e015aab4fad99146edee25f99d95fd2afdf44d829c2ae5f1ca0b2981a14c39a'}
+2026-06-01 14:23:50 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":13679277325,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"z6n8nZQZwY9Oj8W8FixEoS","price":"70000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-06-01 14:23:50 | INFO     | trading_bot.orders | LIMIT order success → orderId=13679277325 status=NEW
+2026-06-01 14:23:50 | INFO     | trading_bot.cli | Order placed successfully: orderId=13679277325
+2026-06-01 14:23:50 | INFO     | trading_bot.cli | Trading Bot session ended
+2026-06-01 14:23:50 | INFO     | trading_bot.cli | ============================================================
